@@ -1,0 +1,10 @@
+# Assignment 1 - Question 22
+print(type(10))
+print(type(3.5))
+print(type("Python"))
+print(type(True))
+print(type(2 + 3j))
+print(type([1, 2]))
+print(type((1, 2)))
+print(type({"a": 1}))
+print(type({1, 2}))
